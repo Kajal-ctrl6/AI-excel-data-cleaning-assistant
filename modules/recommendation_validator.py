@@ -204,7 +204,9 @@ def validate_analysis(analysis: AIAnalysis, df: pd.DataFrame, issues: list[Issue
         except ValueError as exc:
             result.rejected.append((label, str(exc)))
             continue
-        if rec.affected_rows == 0 and rec.action not in {"suggest_missing_value_action"}:
+        # A step waiting for an answer (e.g. every date is ambiguous) changes nothing *yet*: keep the question.
+        waiting = cleaning_engine.is_blocked(rec) is not None
+        if rec.affected_rows == 0 and not waiting and rec.action not in {"suggest_missing_value_action"}:
             result.rejected.append((label, "it would not change or flag any row"))
             continue
         # Merge exact repeats of the same action on the same column (keep the more confident one).
