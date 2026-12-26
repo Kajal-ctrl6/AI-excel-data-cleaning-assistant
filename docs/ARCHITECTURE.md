@@ -119,7 +119,7 @@ when no API key is configured.
 ## 5. Packages and versions
 
 Pinned to the latest stable releases on PyPI as of December 2026, tested on
-Python 3.13 (3.11+ should work).
+Python 3.13 (3.12+ should work).
 
 | Package | Version | Phase | Why |
 |---|---|---|---|
@@ -212,3 +212,46 @@ Changes from the suggested structure, and why:
 | 6 Dashboard + export | Quality score, charts, multi-sheet Excel, CSV, report | ✓ Done (184 tests) |
 | 7 Advanced | Natural-language cleaning, fuzzy duplicates, templates, batch, history | ✓ Done (206 tests) |
 | 8 Ship | Tests, docs, deploy to Streamlit Community Cloud, GitHub polish | ✓ Done (226 tests, CI, Docker, deployment guide) |
+
+## 8. Module reference
+
+| File | Purpose |
+|---|---|
+| `app.py` | Entry point. Page config, sidebar with current dataset, grouped navigation. |
+| `config/settings.py` | All limits: max upload size, preview rows, missing-value tokens, thresholds. |
+| `modules/file_handler.py` | Validates uploads, detects CSV encoding/delimiter, lists sheets, reads one table with **raw values preserved**. Every failure becomes a `FileHandlingError` with a readable message. |
+| `modules/type_inference.py` | Classifies each value (number, formatted number, date, boolean, text) and labels each column by its dominant kind, or *Mixed*. Never changes data. |
+| `modules/value_parsing.py` | `to_number()`: converts `₹50,000`, `Rs. 45000`, `12,00,000`, `(300)` to numbers, and returns `None` instead of guessing for `TBD` or `2.5 lakh`. |
+| `modules/data_profiler.py` | `profile_dataset()` returns a `DatasetProfile`: totals, missing cells, exact duplicate rows, empty columns, and a `ColumnProfile` per column (counts, uniqueness, top values, numeric stats, whitespace and case-variant hints). |
+| `modules/date_analysis.py` | Works out each date's pattern, uses evidence (a day above 12) to settle day/month order per pattern, and labels values valid, ambiguous, invalid or out of range. |
+| `modules/category_matching.py` | Groups equivalent categories by case/spacing, punctuation/accents, RapidFuzz spelling similarity and prefixes, and proposes a canonical value with a per-variant confidence. |
+| `modules/issue_detector.py` | Rules A to G. `detect_issues()` returns `Issue` objects (severity, explanation, affected rows, examples, suggested predefined action, needs-review flag). |
+| `modules/schemas.py` | Pydantic models: `AIAnalysis` (the only shape the AI may return) and `Recommendation` (validated, with the user's decision). |
+| `modules/ai_engine.py` | Builds the compact, redacted context; the system prompt; `OpenAIProvider` (Responses API, strict structured output) and `RuleBasedProvider` (offline); batching for wide tables. |
+| `modules/recommendation_validator.py` | Checks and repairs AI suggestions against the data, enforces approval policy, computes affected rows and previews. |
+| `modules/cleaning_engine.py` | One function per action, `preview_step()` for before/after, and `apply_plan()`, which runs approved steps in a safe order from the original data and produces the transformation log and cell-level change log. |
+| `modules/validation_engine.py` | Independently verifies each applied step, row and column counts, new blanks and data types, then re-runs detection to classify each original issue as resolved, partly resolved, flagged or remaining (with a reason). |
+| `modules/quality_score.py` | Transparent, configurable 0-100 score across five dimensions, per column and overall, plus a before/after comparison table. |
+| `modules/report_generator.py` | Builds the 6-sheet formatted workbook, CSV exports (with formula-injection protection) and the HTML cleaning report. |
+| `modules/nl_planner.py` | Turns a plain-English request into an `NLPlan` of predefined operations: `plan_with_ai()` (structured output) or `plan_offline()` (keyword rules). Refuses requests that would invent data and honours "do not delete". |
+| `modules/templates.py` | `CleaningTemplate` (Pydantic): build from approved recommendations, save/load as JSON, turn back into a plan for a new file. |
+| `modules/history.py` | SQLite store for run history (metadata only) and saved templates. |
+| `modules/pipeline.py` | Applies a template to one table or a batch of files, builds the summary table and the zip of cleaned workbooks. |
+| `utils/session_manager.py` | The only code that touches `st.session_state`. Keeps `original_df` (never modified) plus recommendations, cleaning results and exports for the current file. |
+| `utils/loaders.py` | `st.cache_data` wrappers so files are not re-read on every click, plus `load_into_session()`, the single entry point for loading. |
+| `utils/ui.py` | Shared CSS, page headers, metric cards, empty states. |
+| `utils/charts.py` | Plotly charts in one consistent style: missing by column, distinct values by column, top values. |
+| `utils/rec_cards.py`, `utils/actions.py` | Shared recommendation review cards and the single "apply plan, validate, record history" action used by several pages. |
+| `app_pages/ai_recommendations.py` | Generate, inspect what was sent, review and decide on each recommendation. |
+| `app_pages/cleaning_workspace.py` | Execution plan with previews, apply/undo, validation summary, before/after comparison and logs. |
+| `app_pages/reports_export.py` | Quality dashboard (metrics and charts) and the four downloads. |
+| `app_pages/dashboard.py` | Home page: upload, samples, how it works, feature overview. |
+| `app_pages/data_preview.py` | File info, worksheet picker, preview with row/column controls, inferred types table. |
+| `app_pages/data_quality.py` | Detected issues with filters, details, mappings and affected rows; key-column settings; profile overview charts. |
+| `app_pages/nl_cleaning.py` | Plain-English Cleaning page. |
+| `app_pages/templates_batch.py` | Save / apply templates and batch processing. |
+| `scripts/generate_readme_charts.py` | Draws the README charts in `docs/images/` from a real run on the employee sample. |
+| `scripts/generate_sample_data.py` | Builds synthetic messy employee and sales datasets with a fixed seed. |
+| `tests/` | 226 tests (unit tests plus end-to-end app tests with Streamlit's `AppTest`), including the plain-English planner (including refusals), templates, SQLite history, batch processing, every cleaning action, the never-guess rules, audit logs, validation checks, quality scoring, workbook structure and safety, AI redaction and a fake OpenAI client. No test calls the real API. |
+| `docs/` | `ARCHITECTURE.md` (design and decisions), `USER_GUIDE.md` (feature walkthrough), `DEPLOYMENT.md`. |
+| `Dockerfile`, `.github/workflows/tests.yml` | Container image and the CI test workflow. |

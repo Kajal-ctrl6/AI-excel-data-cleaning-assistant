@@ -1,74 +1,153 @@
+<div align="center">
+
 # AI Excel Data Cleaning Assistant
 
+**Turn messy spreadsheets into clean, documented data, and approve every change yourself.**
+
 [![Tests](https://github.com/Kajal-ctrl6/AI-excel-data-cleaning-assistant/actions/workflows/tests.yml/badge.svg)](https://github.com/Kajal-ctrl6/AI-excel-data-cleaning-assistant/actions/workflows/tests.yml)
-![Python 3.13](https://img.shields.io/badge/python-3.13-blue)
-![License: MIT](https://img.shields.io/badge/license-MIT-green)
+![Version 1.0.0](https://img.shields.io/badge/version-1.0.0-4F46E5)
+![Python 3.13](https://img.shields.io/badge/python-3.13-3776AB?logo=python&logoColor=white)
+![Streamlit 1.68](https://img.shields.io/badge/streamlit-1.68-FF4B4B?logo=streamlit&logoColor=white)
+![Pandas 3.1](https://img.shields.io/badge/pandas-3.1-150458?logo=pandas&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/license-MIT-008a17)](LICENSE)
 
-Upload a messy Excel or CSV file, see exactly what is wrong with it, get
-AI-assisted cleaning recommendations you approve one by one, and download a
-cleaned workbook with a full audit trail.
+[Results](#results) · [Features](#features) · [How it works](#how-it-works) · [Quick start](#quick-start) · [Documentation](#documentation)
 
-Built with Python, Pandas, Streamlit, OpenAI structured outputs (optional),
-Pydantic, RapidFuzz, Plotly, OpenPyXL and SQLite. **Version 1.0.0.**
+<img src="docs/images/reports.png" alt="Reports and Export page showing the quality score rising from 92.5 to 96.8" width="860">
+
+</div>
+
+## Overview
+
+Upload an Excel or CSV file and the app finds what is wrong with it: duplicates,
+mixed date formats, misspelt categories, numbers stored as text, invalid emails
+and more. It proposes a fix for each problem, you approve, edit or reject it, and
+you download a cleaned workbook with a log of every changed cell.
+
+The AI only gives advice. It picks from a fixed list of cleaning operations, and
+tested Python code makes the changes. Without an API key, the app runs offline
+with a built-in rule engine.
+
+## Results
+
+These charts come from a real run on the included
+[employee sample](data/sample_files/employees_messy.xlsx) (130 rows, 8 columns),
+using the offline rule engine with every recommendation approved.
+
+| Issues found | Fully resolved | Partly resolved | Flagged for a person | Changes logged |
+|:---:|:---:|:---:|:---:|:---:|
+| **26** | **14** | **2** | **10** | **308** |
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/quality-score-dark.svg">
+  <img src="docs/images/quality-score-light.svg" alt="Quality score before and after cleaning. Overall 92.5 to 96.8, completeness 96.9 unchanged, uniqueness 93.6 to 96.7, validity 90.0 to 95.9, consistency 85.0 to 99.7, accuracy 94.5 to 94.2." width="860">
+</picture>
+</p>
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/problems-dark.svg">
+  <img src="docs/images/problems-light.svg" alt="Cells affected by the most common formatting problems, before and after cleaning. Most fall to zero; 23 invalid emails are flagged for review." width="860">
+</picture>
+</p>
+
+The 308 logged changes are 302 edited cells and 6 removed duplicate rows.
+
+Completeness does not rise because the app never invents missing values, and
+accuracy stays level because implausible salaries are flagged, not altered.
+The score is an indicator of tidiness, not proof that the data is factually correct.
+
+To redraw the charts, run `python scripts/generate_readme_charts.py`.
 
 ## Features
 
-* **Upload and preview** `.xlsx`, `.xlsm`, `.xls` and `.csv` files (encoding and
-  delimiter detected), choose a worksheet, see inferred column types.
-* **Profiling and issue detection**: missing values, exact and possible
-  duplicates (including fuzzy matches), inconsistent categories
-  (`FINANCE` / `Finance` / `Fin.`), mixed and impossible dates, numbers stored
-  as text (`₹50,000`, `Rs. 45000`), extra spaces, invalid emails, outliers.
-  Each issue has a severity, a plain-English explanation and the affected rows.
-* **AI recommendations**: the model sees a compact, redacted profile (not the
-  whole file) and can only choose from 10 predefined cleaning operations. Every
-  suggestion is validated against the data, then you approve, edit or reject it.
-  Works offline with a rule engine when no API key is set.
-* **Plain-English cleaning**: type *"standardise department names, convert
-  joining dates to DD-MM-YYYY, flag missing salaries, do not delete any
-  records"* and get a plan of predefined operations to approve.
-* **Cleaning with validation**: approved steps run in a safe order from the
-  original data; each step is independently verified; every changed cell is
-  logged; undo at any time.
-* **Quality dashboard**: a transparent 0-100 score over five dimensions, before
-  and after.
-* **Exports**: a 6-sheet Excel workbook (cleaned data with highlights, original
-  data, cleaning log, change details, quality report, remaining issues), CSV,
-  and an HTML report.
-* **Templates, batch and history**: save an approved plan as a template, apply
-  it to next month's file or to 20 files at once, and see past runs.
+| | Feature | What you get |
+|:---:|---|---|
+| 📥 | **Upload and preview** | `.xlsx`, `.xlsm`, `.xls` and `.csv`, with worksheet choice and automatic encoding, delimiter and column type detection |
+| 🔍 | **Issue detection** | Missing values, exact and fuzzy duplicates, inconsistent categories, mixed or impossible dates, currency text, invalid emails and outliers, each with a severity and an explanation |
+| 🤖 | **AI recommendations** | Suggestions based on a compact, redacted profile, checked against your data before you see them |
+| 💬 | **Plain-English cleaning** | Type *"standardise department names, flag missing salaries, do not delete any records"* and get a plan to approve |
+| ✅ | **Validated cleaning** | Steps run in a safe order, each result is checked independently, and you can undo at any time |
+| 📊 | **Quality dashboard** | A transparent 0 to 100 score over five dimensions, before and after |
+| 📤 | **Exports** | A 6-sheet Excel workbook, CSV and an HTML report |
+| 🔁 | **Templates and batch** | Save a plan, reuse it on next month's file or on 20 files at once, and review past runs |
 
-## Safety rules the app enforces
+### Screenshots
 
-* The original upload is never modified; cleaned data is kept separately.
-* AI output is never executed as code. It must match a strict schema of
-  predefined operations, and Python validates every suggestion.
-* Missing values are never filled with invented values (no zeros, means or
-  guesses). They can be flagged, left blank, or marked "Unknown".
-* Ambiguous dates (`05/04/2023`) are never guessed; you choose day-first or
-  month-first.
-* Only exact duplicates in the original upload can be deleted, and only with
-  your approval. Possible duplicates are flagged.
-* Personal columns are redacted to shapes before anything is sent to the AI,
-  and uploaded values are never written to logs or history.
-* Exports cannot carry live formulas (CSV formula-injection protection).
+| Find the problems | Review each fix |
+|:---:|:---:|
+| <img src="docs/images/data-quality.png" alt="Data Quality page with 26 detected issues grouped by category"> | <img src="docs/images/recommendations.png" alt="Recommendation cards with approve and reject buttons"> |
+| **Apply and validate** | **Start from a file or a sample** |
+| <img src="docs/images/workspace.png" alt="Cleaning Workspace showing the validated result"> | <img src="docs/images/home.png" alt="Home page with file upload and sample datasets"> |
 
 ## How it works
 
-```
-Upload → Read raw values → Profile → Detect issues ─┬─> AI / rule recommendations ─┐
-                                                    └─> Plain-English plan ────────┤
-                                                                                   ▼
-          Download ← Quality score & report ← Validate ← Apply approved steps ← You approve
+```mermaid
+flowchart LR
+    A["Upload<br/>Excel or CSV"] --> B["Profile and<br/>detect issues"]
+    B --> C["AI or rule-based<br/>recommendations"]
+    B --> D["Plain-English<br/>request"]
+    C --> E{"You approve,<br/>edit or reject"}
+    D --> E
+    E -->|approved| F["Apply steps<br/>in Python"]
+    F --> G["Validate<br/>and score"]
+    G --> H["Export workbook,<br/>CSV and report"]
+    G -.->|undo or adjust| E
+
+    classDef decision fill:#4F46E5,stroke:#4F46E5,color:#ffffff
+    class E decision
 ```
 
-`modules/` holds all data logic as plain Python (no Streamlit), so it is fully
-unit-tested; `app_pages/` and `utils/` are the Streamlit layer. See
-[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the design.
+### Architecture
+
+The data logic is plain Python with no Streamlit code in it, so it can be tested
+on its own.
+
+```mermaid
+flowchart TB
+    subgraph UI["Streamlit interface"]
+        direction LR
+        P["<b>app_pages/</b><br/>8 pages"] --- U["<b>utils/</b><br/>session, charts, loaders"]
+    end
+    subgraph CORE["Core logic in modules/"]
+        direction LR
+        A["<b>Read</b><br/>file_handler<br/>type_inference"] --> B["<b>Analyse</b><br/>data_profiler<br/>issue_detector"]
+        B --> C["<b>Recommend</b><br/>ai_engine, nl_planner<br/>recommendation_validator"]
+        C --> D["<b>Clean</b><br/>cleaning_engine<br/>validation_engine"]
+        D --> E["<b>Report</b><br/>quality_score<br/>report_generator"]
+    end
+    UI <--> CORE
+    CORE <-.->|"redacted profile only"| LLM(["OpenAI API (optional)"])
+    CORE --> DB[("SQLite run history")]
+```
+
+### Safety rules
+
+- **Your upload is never modified.** Cleaned data is kept separately.
+- **AI output is never run as code.** It must match a strict schema of predefined operations.
+- **Nothing is invented.** Missing values are flagged, left blank or marked "Unknown", never filled with zeros or averages.
+- **Ambiguous dates are never guessed.** For `05/04/2023`, you choose day-first or month-first.
+- **Only exact duplicates can be deleted**, and only with your approval. Possible duplicates are flagged.
+- **Personal data is redacted** before anything goes to the AI. This is on by default.
+- **Exports cannot carry live formulas** from an uploaded file.
+
+### Quality score
+
+| Dimension | Weight | Share of cells or rows that |
+|---|:---:|---|
+| Completeness | 30% | are not missing |
+| Validity | 25% | have no format problems |
+| Uniqueness | 20% | are not duplicate rows or repeated key values |
+| Consistency | 15% | are spaced, capitalised and named the same way |
+| Accuracy | 10% | are plausible numbers, with no unexpected negatives or extreme outliers |
+
+You can change the weights in [`config/settings.py`](config/settings.py). Flagged
+values still count against the score, because flagging does not fix them.
 
 ## Quick start
 
-You need Python 3.11 or newer (developed and tested on 3.13).
+You need Python 3.12 or newer. The project is developed and tested on 3.13.
 
 ```bash
 git clone https://github.com/Kajal-ctrl6/AI-excel-data-cleaning-assistant.git
@@ -78,154 +157,76 @@ python -m venv .venv
 source .venv/bin/activate          # Windows (PowerShell): .venv\Scripts\Activate.ps1
 
 pip install -r requirements.txt
-
-cp .env.example .env               # Windows: copy .env.example .env
-# optional: put your OpenAI key in .env as OPENAI_API_KEY=sk-...
-
-python -m pytest                   # 226 tests, about 10 seconds, no API key needed
 streamlit run app.py               # opens http://localhost:8501
 ```
 
-Then load a sample from the Home page and follow the
-[user guide](docs/USER_GUIDE.md). Without an API key everything works using the
-offline rule engine; with a key you also get AI column understanding and
-synonym detection (`HR` = `Human Resources`).
+Choose a sample on the Home page, click **Load sample**, and follow the
+[user guide](docs/USER_GUIDE.md).
 
-## Deployment
+### Turn on the AI (optional)
 
-[docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) covers Streamlit Community Cloud (free
-public demo), Docker, and a plain server, plus every configuration variable.
-In short, for Community Cloud: push to GitHub, create an app pointing at
-`app.py`, pick Python 3.13, and paste your key into **Secrets** (or leave it
-out for an offline demo).
+Copy `.env.example` to `.env` and add your key. The AI adds column understanding
+and synonyms that rules cannot know, such as `HR` = `Human Resources`.
+
+| Variable | Default | Purpose |
+|---|---|---|
+| `OPENAI_API_KEY` | empty | Your OpenAI key. Leave it empty to stay offline. |
+| `OPENAI_MODEL` | `gpt-6-luna` | The model to use |
+| `LLM_PROVIDER` | `openai` | Set to `offline` to never contact an AI service |
+| `AI_REDACT_PERSONAL_DATA` | `true` | Hides names, emails and phone numbers from the AI |
+| `MAX_FILE_SIZE_MB` | `50` | Upload limit |
 
 ## Testing
 
 ```bash
-python -m pytest                         # everything
-python -m pytest tests/test_cleaning_engine.py -q   # one module
+python -m pytest
 ```
 
-The suite covers every cleaning action, the never-guess rules, audit logs,
-validation, quality scoring, workbook structure and safety, AI redaction (with a
-fake OpenAI client, so no test calls the real API), the plain-English planner,
-templates, history, batch processing, and end-to-end runs of every page with
-Streamlit's `AppTest`. GitHub Actions runs it on every push.
+The 226 tests take about 10 seconds and need no API key. They cover every
+cleaning action, the safety rules, scoring, exports, AI redaction and full runs
+through the app's pages. GitHub Actions runs them on every pull request and on
+every push to `main`.
 
-To regenerate the synthetic samples: `python scripts/generate_sample_data.py`
-(fixed seed, so the output is identical every time).
+## Tech stack
 
-## How the quality score works
-
-Each dimension is the percentage of cells (or rows) passing its checks:
-Completeness (not missing), Uniqueness (no duplicate rows or key values),
-Validity (no format problems), Consistency (no spacing/case/category/format
-variations) and Accuracy (numeric plausibility: no unexpected negatives or
-extreme outliers; blank where no rule applies). The overall score is a
-weighted average using `QUALITY_WEIGHTS` in `config/settings.py`
-(30/20/25/15/10 by default). Flagged values still count against the score,
-because flagging does not fix them. **The score is an indicator, not proof that
-the data is factually correct.**
+| Area | Tools |
+|---|---|
+| Interface | Streamlit, Plotly |
+| Data | Pandas, NumPy, OpenPyXL, RapidFuzz |
+| AI | OpenAI structured outputs, Pydantic |
+| Storage | SQLite |
+| Quality | Pytest, GitHub Actions |
+| Deployment | Streamlit Community Cloud, Docker |
 
 ## Project structure
 
-| File | Purpose |
+```text
+├── app.py            Entry point and navigation
+├── app_pages/        One file per page
+├── modules/          Detection, AI, cleaning, validation, scoring and export
+├── utils/            Session state, charts and shared interface code
+├── config/           Limits, thresholds and score weights
+├── data/             Synthetic sample files
+├── scripts/          Sample data and README chart generators
+├── tests/            226 unit and end-to-end tests
+└── docs/             Guides and images
+```
+
+## Documentation
+
+| Guide | Contents |
 |---|---|
-| `app.py` | Entry point. Page config, sidebar with current dataset, grouped navigation. |
-| `config/settings.py` | All limits: max upload size, preview rows, missing-value tokens, thresholds. |
-| `modules/file_handler.py` | Validates uploads, detects CSV encoding/delimiter, lists sheets, reads one table with **raw values preserved**. Every failure becomes a `FileHandlingError` with a readable message. |
-| `modules/type_inference.py` | Classifies each value (number, formatted number, date, boolean, text) and labels each column by its dominant kind, or *Mixed*. Never changes data. |
-| `modules/value_parsing.py` | `to_number()`: converts `₹50,000`, `Rs. 45000`, `12,00,000`, `(300)` to numbers, and returns `None` instead of guessing for `TBD` or `2.5 lakh`. |
-| `modules/data_profiler.py` | `profile_dataset()` returns a `DatasetProfile`: totals, missing cells, exact duplicate rows, empty columns, and a `ColumnProfile` per column (counts, uniqueness, top values, numeric stats, whitespace and case-variant hints). |
-| `modules/date_analysis.py` | Works out each date's pattern, uses evidence (a day above 12) to settle day/month order per pattern, and labels values valid, ambiguous, invalid or out of range. |
-| `modules/category_matching.py` | Groups equivalent categories by case/spacing, punctuation/accents, RapidFuzz spelling similarity and prefixes, and proposes a canonical value with a per-variant confidence. |
-| `modules/issue_detector.py` | Rules A to G. `detect_issues()` returns `Issue` objects (severity, explanation, affected rows, examples, suggested predefined action, needs-review flag). |
-| `modules/schemas.py` | Pydantic models: `AIAnalysis` (the only shape the AI may return) and `Recommendation` (validated, with the user's decision). |
-| `modules/ai_engine.py` | Builds the compact, redacted context; the system prompt; `OpenAIProvider` (Responses API, strict structured output) and `RuleBasedProvider` (offline); batching for wide tables. |
-| `modules/recommendation_validator.py` | Checks and repairs AI suggestions against the data, enforces approval policy, computes affected rows and previews. |
-| `modules/cleaning_engine.py` | One function per action, `preview_step()` for before/after, and `apply_plan()`, which runs approved steps in a safe order from the original data and produces the transformation log and cell-level change log. |
-| `modules/validation_engine.py` | Independently verifies each applied step, row and column counts, new blanks and data types, then re-runs detection to classify each original issue as resolved, partly resolved, flagged or remaining (with a reason). |
-| `modules/quality_score.py` | Transparent, configurable 0-100 score across five dimensions, per column and overall, plus a before/after comparison table. |
-| `modules/report_generator.py` | Builds the 6-sheet formatted workbook, CSV exports (with formula-injection protection) and the HTML cleaning report. |
-| `modules/nl_planner.py` | Turns a plain-English request into an `NLPlan` of predefined operations: `plan_with_ai()` (structured output) or `plan_offline()` (keyword rules). Refuses requests that would invent data and honours "do not delete". |
-| `modules/templates.py` | `CleaningTemplate` (Pydantic): build from approved recommendations, save/load as JSON, turn back into a plan for a new file. |
-| `modules/history.py` | SQLite store for run history (metadata only) and saved templates. |
-| `modules/pipeline.py` | Applies a template to one table or a batch of files, builds the summary table and the zip of cleaned workbooks. |
-| `utils/session_manager.py` | The only code that touches `st.session_state`. Keeps `original_df` (never modified) plus recommendations, cleaning results and exports for the current file. |
-| `utils/loaders.py` | `st.cache_data` wrappers so files are not re-read on every click, plus `load_into_session()`, the single entry point for loading. |
-| `utils/ui.py` | Shared CSS, page headers, metric cards, empty states. |
-| `utils/charts.py` | Plotly charts in one consistent style: missing by column, distinct values by column, top values. |
-| `utils/rec_cards.py`, `utils/actions.py` | Shared recommendation review cards and the single "apply plan, validate, record history" action used by several pages. |
-| `app_pages/ai_recommendations.py` | Generate, inspect what was sent, review and decide on each recommendation. |
-| `app_pages/cleaning_workspace.py` | Execution plan with previews, apply/undo, validation summary, before/after comparison and logs. |
-| `app_pages/reports_export.py` | Quality dashboard (metrics and charts) and the four downloads. |
-| `app_pages/dashboard.py` | Home page: upload, samples, how it works, feature overview. |
-| `app_pages/data_preview.py` | File info, worksheet picker, preview with row/column controls, inferred types table. |
-| `app_pages/data_quality.py` | Detected issues with filters, details, mappings and affected rows; key-column settings; profile overview charts. |
-| `app_pages/nl_cleaning.py` | Plain-English Cleaning page. |
-| `app_pages/templates_batch.py` | Save / apply templates and batch processing. |
-| `scripts/generate_sample_data.py` | Builds synthetic messy employee and sales datasets with a fixed seed. |
-| `tests/` | 226 tests (unit tests plus end-to-end app tests with Streamlit's `AppTest`), including the plain-English planner (including refusals), templates, SQLite history, batch processing, every cleaning action, the never-guess rules, audit logs, validation checks, quality scoring, workbook structure and safety, AI redaction and a fake OpenAI client. No test calls the real API. |
-| `docs/` | `ARCHITECTURE.md` (design and decisions), `USER_GUIDE.md` (feature walkthrough), `DEPLOYMENT.md`. |
-| `Dockerfile`, `.github/workflows/tests.yml` | Container image and the CI test workflow. |
+| [User guide](docs/USER_GUIDE.md) | A walkthrough of every feature |
+| [Architecture](docs/ARCHITECTURE.md) | Design decisions and a reference for every module |
+| [Deployment](docs/DEPLOYMENT.md) | Streamlit Community Cloud, Docker and plain servers |
+| [Known limitations](docs/LIMITATIONS.md) | What the app does not do |
+| [Changelog](CHANGELOG.md) | Release history |
 
-## Sample data
+Before you use real data, note that the app has no user accounts, so deploy it
+privately. Exports are new workbooks: original formatting, charts and live
+formulas are not carried over. The live OpenAI connection has so far been tested
+only with a simulated client.
 
-`data/sample_files/` contains synthetic data only (all names and emails are
-fictitious, emails use `example.com`):
+## License
 
-* `employees_messy.xlsx` (sheets: Employees, Departments, Notes) and
-  `employees_messy.csv`: missing IDs, exact and near duplicates, department
-  variants (`FINANCE`, `Fin.`, `HR`), six date formats plus impossible dates,
-  salaries with `₹`, `Rs.`, commas, "lakh", negatives, outliers and "TBD",
-  extra spaces, broken emails, misspelt locations (`Banglore`, `Hyderbad`),
-  missing statuses.
-* `sales_messy.csv`: region variants, mixed date formats, quantities as words,
-  `$` prices, Yes/Y/TRUE/false booleans, duplicate orders.
-
-## Known limitations
-
-* Reading uses Pandas, so Excel **formulas are read as their last saved
-  values** and cell formatting is not carried into the app. The exported
-  workbook is a new, cleanly formatted file rather than an
-  edited copy of the original.
-* Password-protected workbooks are not supported.
-* `.xls` files are read with `xlrd`; for best results save as `.xlsx`.
-* The first row of each sheet is treated as the header.
-* Profiling compares values exactly as stored (as text), so `45000` and
-  `45000.0` count as different values. Missing values include blanks and
-  placeholder text such as `N/A`, `null`, `-` (full list in `config/settings.py`).
-* Numbers with a decimal comma (`3,50 €`) are not converted, because `3,50`
-  could mean 3.5 or a typo for 350; they are reported for you to decide.
-* Numeric statistics skip values that do not convert unambiguously, and the
-  profile shows how many were skipped.
-* Rule-based detection cannot know synonyms such as `HR` = `Human Resources`
-  or `Bombay` = `Mumbai`; that is the AI's job. Abbreviations caught
-  by prefix (`Fin` → `Finance`) get low confidence and always need review.
-* Fuzzy duplicate matching compares the text columns of every pair of rows
-  (numbers and Yes/No values must match exactly), so it is skipped above
-  5,000 rows (normalised matching still runs). Thresholds are in `config/settings.py`.
-* Outliers use Tukey's fences with k = 3 (far-out values only), and columns
-  with 10 or fewer distinct numbers (price lists, ratings) are skipped.
-* The live OpenAI call is covered by tests with a fake client only. If your
-  account cannot use `gpt-6-luna`, the app says so; set `OPENAI_MODEL` in `.env`.
-* With `store=False`, OpenAI does not keep the request for later retrieval,
-  but the request still leaves your machine. Keep redaction on for real
-  personal data, and check your organisation's policy before using real data.
-* In the app, standardised dates are text in the format you chose; in the
-  exported workbook they are real Excel dates with that display format.
-* **Workbook preservation:** the export is a new workbook. Formulas in the
-  upload are exported as their last saved values, and original formatting,
-  colours, merged cells, comments, charts and other sheets are not carried
-  over. Only the selected worksheet is cleaned.
-* Text beginning with `=` is always written as text, so nothing from an upload
-  can become a live formula. In CSV exports, values starting with `=`, `+`,
-  `@` or `-` followed by a non-digit are prefixed with `'` for the same reason.
-* There are no user accounts. Deploy it privately (or behind a login) for
-  anything other than the synthetic demo data.
-* Not yet verified against the live OpenAI API or in every browser; the AI
-  path is tested with a fake client.
-
-## Licence
-
-MIT, see [LICENSE](LICENSE). The sample data is synthetic; names and emails are fictitious.
+[MIT](LICENSE). The sample data is synthetic, and all names and emails in it are fictitious.

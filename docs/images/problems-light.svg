@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 484" width="860" height="484" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Cells affected by the most common formatting problems">
+<rect x=".5" y=".5" width="859" height="483" rx="10" fill="#ffffff" stroke="#e0e0e0"/>
+<text x="28.0" y="38.0" fill="#191919" font-size="18" text-anchor="start" font-weight="600">Cells affected by the most common formatting problems</text>
+<text x="28.0" y="61.0" fill="#666666" font-size="13" text-anchor="start" font-weight="400">Employee sample. Invalid emails are flagged for a person, because fixing them would mean guessing.</text>
+<rect x="28" y="83" width="10" height="10" rx="2" fill="#9c9c9c"/>
+<text x="45.0" y="92.5" fill="#666666" font-size="13" text-anchor="start" font-weight="400">Before cleaning</text>
+<rect x="173" y="83" width="10" height="10" rx="2" fill="#257de0"/>
+<text x="190.0" y="92.5" fill="#666666" font-size="13" text-anchor="start" font-weight="400">After cleaning</text>
+<text x="326.0" y="138.5" fill="#191919" font-size="13" text-anchor="end" font-weight="400">Joining Date: mixed date formats</text>
+<path d="M340 119h446.0a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-446.0z" fill="#9c9c9c"/>
+<text x="797.0" y="130.5" fill="#666666" font-size="12" text-anchor="start" font-weight="400">87</text>
+<path d="M340 135h16.7a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-16.7z" fill="#257de0"/>
+<text x="367.7" y="146.5" fill="#191919" font-size="12" text-anchor="start" font-weight="400">4</text>
+<text x="326.0" y="182.5" fill="#191919" font-size="13" text-anchor="end" font-weight="400">Location: spelling and case variants</text>
+<path d="M340 163h259.8a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-259.8z" fill="#9c9c9c"/>
+<text x="610.8" y="174.5" fill="#666666" font-size="12" text-anchor="start" font-weight="400">51</text>
+<text x="347.0" y="190.5" fill="#191919" font-size="12" text-anchor="start" font-weight="400">0</text>
+<text x="326.0" y="226.5" fill="#191919" font-size="13" text-anchor="end" font-weight="400">Annual Salary: currency symbols in numbers</text>
+<path d="M340 207h244.3a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-244.3z" fill="#9c9c9c"/>
+<text x="595.3" y="218.5" fill="#666666" font-size="12" text-anchor="start" font-weight="400">48</text>
+<text x="347.0" y="234.5" fill="#191919" font-size="12" text-anchor="start" font-weight="400">0</text>
+<text x="326.0" y="270.5" fill="#191919" font-size="13" text-anchor="end" font-weight="400">Department: spelling and case variants</text>
+<path d="M340 251h208.1a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-208.1z" fill="#9c9c9c"/>
+<text x="559.1" y="262.5" fill="#666666" font-size="12" text-anchor="start" font-weight="400">41</text>
+<path d="M340 267h11.5a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-11.5z" fill="#257de0"/>
+<text x="362.5" y="278.5" fill="#191919" font-size="12" text-anchor="start" font-weight="400">3</text>
+<text x="326.0" y="314.5" fill="#191919" font-size="13" text-anchor="end" font-weight="400">Employment Status: spelling and case variants</text>
+<path d="M340 295h125.3a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-125.3z" fill="#9c9c9c"/>
+<text x="476.3" y="306.5" fill="#666666" font-size="12" text-anchor="start" font-weight="400">25</text>
+<text x="347.0" y="322.5" fill="#191919" font-size="12" text-anchor="start" font-weight="400">0</text>
+<text x="326.0" y="358.5" fill="#191919" font-size="13" text-anchor="end" font-weight="400">Email: invalid addresses</text>
+<path d="M340 339h120.1a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-120.1z" fill="#9c9c9c"/>
+<text x="471.1" y="350.5" fill="#666666" font-size="12" text-anchor="start" font-weight="400">24</text>
+<path d="M340 355h115.0a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-115.0z" fill="#257de0"/>
+<text x="466.0" y="366.5" fill="#191919" font-size="12" text-anchor="start" font-weight="400">23</text>
+<text x="326.0" y="402.5" fill="#191919" font-size="13" text-anchor="end" font-weight="400">Employee Name: inconsistent capitals</text>
+<path d="M340 383h78.8a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-78.8z" fill="#9c9c9c"/>
+<text x="429.8" y="394.5" fill="#666666" font-size="12" text-anchor="start" font-weight="400">16</text>
+<text x="347.0" y="410.5" fill="#191919" font-size="12" text-anchor="start" font-weight="400">0</text>
+<text x="326.0" y="446.5" fill="#191919" font-size="13" text-anchor="end" font-weight="400">Annual Salary: numbers stored as text</text>
+<path d="M340 427h58.1a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-58.1z" fill="#9c9c9c"/>
+<text x="409.1" y="438.5" fill="#666666" font-size="12" text-anchor="start" font-weight="400">12</text>
+<text x="347.0" y="454.5" fill="#191919" font-size="12" text-anchor="start" font-weight="400">0</text>
+<line x1="340" x2="340" y1="114" y2="462" stroke="#666666"/>
+</svg>
