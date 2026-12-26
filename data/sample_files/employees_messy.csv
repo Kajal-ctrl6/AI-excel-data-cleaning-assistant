@@ -1,0 +1,131 @@
+Employee_ID,Employee_Name,Department,Joining_Date,Annual_Salary,Location,Email,Employment_Status
+EMP0043,Karan Joshi,Operations,"October 27, 2015",1445000,Hyderbad,karan.joshi@example.com,Y
+EMP0083,Siddharth Patel,engineering,2021-08-24,TBD,Mumbai,siddharth.patel@example.com,on leave
+EMP0113,  Tara Menon,Human Resources,26/02/2017,-1620000,Bombay,tara.menon@example.com,Active
+EMP0109,Arjun Menon,Sales,09-06-2015,1850000,Bengaluru ,arjun.menon@example.com,On Leave
+EMP0016,Rohan Nair,Human Resources,28/10/2017,"₹1,690,000",Mumbaai, ROHAN.NAIR@EXAMPLE.COM ,Active
+EMP0007,Nikhil Deshmukh,Human Resources,14/02/2018,890000,Hyderbad,nikhil.deshmukh@example.com,
+EMP0060,Ananya Nair,Sale,2022-06-28 00:00:00,"₹1,360,000",Hyderabad,,Leave
+EMP0046,Sneha Sharma,Fin,2022-07-25 00:00:00,"₹880,000",Mumbai,sneha.sharma@example.com,On Leave
+EMP0009,Nikhil Nair,engineering,29/02/2016,580000,Hyderbad,nikhil.nair@example.com,On Leave
+EMP0006,Pooja Deshmukh,Engineering,2020-03-06,1035000,bengaluru,pooja.deshmukh@@example.com,ACTIVE
+EMP0035,  Arjun Nair,Human resources,2021-07-09 00:00:00,2100000,Mumbai, ARJUN.NAIR@EXAMPLE.COM ,ACTIVE
+EMP0084,NEHA REDDY,Fin,2023-05-11 00:00:00,1580000,Hyderabad,neha.reddy@example.com,on leave
+EMP0032,Tara Gupta,Fin.,2023-05-13,2235000,Chennai,,Active
+EMP0078,Nikhil Joshi,Engineering,01-27-2015,10.8 lakh,Chennai,nikhil.joshi@example.com,resigned
+EMP0060,Ananya Nair,Sale,2022-06-28 00:00:00,"₹1,360,000",Hyderabad,,Leave
+EMP0078,Nikhil Joshi,Engineering,01-27-2015,10.8 lakh,Chennai,nikhil.joshi@example.com,resigned
+EMP0119,Vikram Sharma,H.R.,00/00/0000,2455000,Mumbaai,vikram.sharma@example.com,ACTIVE
+EMP0018,Neha Gupta,Ops,2023-10-18,2275000,Chennai,neha.gupta@example.com,Leave
+EMP0026,Aarav Gupta,Operations,28-Apr-2020,"₹1,980,000",Mumbai,aarav.gupta@example.com,Resigned
+EMP0095,Sneha Reddy,Engineering,2021-12-28 00:00:00,2485000,HYDERABAD, SNEHA.REDDY@EXAMPLE.COM ,Leave
+EMP0024,  Ananya Nair,Finance,2022-02-11,"₹610,000",bengaluru,ananya.nair@@example.com,Y
+EMP0085,Rahul Menon,Sales,2024-09-25,Rs. 1420000,chennai,rahul.menon@example.com,Active
+EMP0066,Pooja  Iyer,Engineering,10-02-2015,1980000,Hyderabad,pooja.iyer@example.com,Active
+EMP0048,Isha Joshi,engineering,22/08/2016,2115000,Pune, ISHA.JOSHI@EXAMPLE.COM ,Resigned
+EMP0118,Sneha Menon,Operations,07/03/2016,1270000,Hyderbad,sneha.menon@@example.com,Resigned
+EMP0004,Isha Patel,Ops,2020-07-20,1370000,bengaluru,isha.patel@example.com,Left
+EMP0073,rohan sharma,Human Resources,28/01/2016,,Mumbaai,rohan.sharma@example.com,On Leave
+EMP0069,Neha Reddy,Finance,2019-07-11 00:00:00,7.3 lakh,Mumbai ,neha.reddy@example.com,Active
+EMP0096,Riya Sharma,Finance,"May 10, 2022",775000,mumbai,riya.sharma@example.com,Active
+EMP0058,Kabir Reddy,Operations,2021-10-06,Rs. 1825000,Mumbai ,kabir.reddy@example.com,Leave
+EMP0105,Priya Joshi,Finance,2019-05-05,"₹2,270,000",Puné,priya.joshi@example.com,resigned
+EMP0036,Pooja Nair,sales ,09-Nov-2018,2445000,Mumbai,pooja.nair@example.com,
+EMP0042,NEHA SHARMA,Engineering,15/01/2019,"₹1,950,000",Bengaluru ,neha.sharma@example,resigned
+EMP0005,Neha Reddy,Operations,09/12/2023,2000000,Hyderabad,neha.reddy@example.com,Resigned
+EMP0013,Rahul Sharma,Fin.,not available,505000,Bengaluru ,rahul.sharma@example.com,On Leave
+EMP0101,Priya Reddy,Operations,13/11/2018,Rs. 1110000,Bangalore,priya.reddyexample.com,
+EMP0059,Diya Menon,hr,2019-08-03,"₹1,565,000",pune,diya.menonexample.com,on leave
+EMP0090,Aditya Nair,Operations,31/02/2021,"₹940,000",mumbai,aditya.nair@example.com,Resigned
+EMP0012,Ananya Reddy,Human Resources,"September 27, 2023",-2240000,Chennai,ananya.reddyexample.com,Left
+EMP0100,Karan Iyer,Sales,2019-02-08 00:00:00,"₹1,025,000",Pune,karan.iyer@example.com,Left
+EMP0118,Sneha Menon,Operations,07/03/2016,1270000,Hyderbad,sneha.menon@@example.com,Resigned
+EMP0010,  Aditya Sharma,Finance,22/03/2019,-595000,Mumbai,aditya.sharma@example.com,resigned
+EMP0071,Sneha Gupta,SALES,04-Oct-2024,865000,Bengaluru,sneha.gupta@example.com,Resigned
+EMP0099,Rahul Nair,Engg,22-Feb-2022,11.4 lakh,Puné,rahul.nair@example.com,Y
+EMP0114,Kabir Iyer,SALES,,"1,540,000",Chenai,kabir.iyer@example.com,Active
+EMP0054,Pooja Reddy,Operations,03-19-2017,"1,530,000",Puné, POOJA.REDDY@EXAMPLE.COM ,resigned
+,Aarav Nair,Engineering ,2022-02-03,confidential,Mumbai,aarav.nair@example.com,Resigned
+EMP0028,Sneha Sharma,Engineering,,1125000,Mumbai,sneha.sharma@example.com,ACTIVE
+EMP0068,Isha Patel,Sales,12/10/2016,"₹950,000",Chennai,isha.patel@example.com,On Leave
+EMP0103,Aditya Patel,hr,"February 08, 2022",1375000,Pune,aditya.patel@example.com,Resigned
+EMP0096,Riya Sharma,Finance,"May 10, 2022",775000,mumbai,riya.sharma@example.com,Active
+EMP0081,  Vikram Deshmukh,sales ,2017-12-05 00:00:00,,Bengaluru,vikram.deshmukh@example,Leave
+EMP0116,Aditya Nair,Finance,29-Jul-2018,1305000,Pune,aditya.nair@example.com,On Leave
+EMP0041,Isha Patel,Human Resources,2016-01-09,350000,Bengaluru,isha.patel@example.com,Resigned
+EMP0112,Priya  Joshi,Human resources,04-Jun-2023,895000,Bengaluru,priya.joshi@example.com,Resigned
+EMP0037,Sneha Deshmukh,Sales,18/05/2019,-1000000,pune,sneha.deshmukh@example,On Leave
+EMP0086,Isha Gupta,hr,not available,"₹1,840,000",Banglore,,On Leave
+EMP0025,ISHA PATEL,hr,2017-01-11,Rs. 1580000,Bangalore ,,
+EMP0051,Neha Reddy,Engineering,10/08/2019,1485000,Pune,neha.reddy@example.com,Resigned
+EMP0089,Riya Kulkarni,H.R.,2019-11-07,Rs. 1320000,Pune,riya.kulkarni@example.com,On Leave
+EMP0053,Meera Joshi,Engineering,2019-10-28,2190000,Hyderabad,meera.joshi@example.com,On Leave
+EMP0074,TARA JOSHI,HR,2015-06-30 00:00:00,565000,Mumbai,tara.joshi@@example.com,Y
+EMP0062,Tara Iyer,H.R.,24-Oct-2016,,Bengaluru ,tara.iyer@example,
+EMP0092,Diya  Deshmukh,Sales,09-Sep-2015,1785000,HYDERABAD,diya.deshmukh@example.com,On Leave
+EMP0031,  Riya Sharma,Operations,08/05/2015,"425,000",Mumbai,riya.sharma@example.com,active
+EMP0076,Pooja Iyer,Human Resources,2017-08-09 00:00:00,2460000,Poona,pooja.iyer@example.com,On Leave
+EMP0014,Aditya Sharma,Engineering,14-Dec-2015,"₹810,000",Banglore,aditya.sharma@example.com,Resigned
+EMP0056,Sneha Deshmukh,Ops,2017-11-06,102000000,Bengaluru,sneha.deshmukh@example.com,On Leave
+EMP0111,Riya Iyer,Sale,18/09/2023,1275000,Chennai,riya.iyer@@example.com,Resigned
+EMP0077,Arjun Deshmukh,Human Resources,2015-03-04,705000,Puné,arjun.deshmukh@example.com,Resigned
+EMP0033,Siddharth Deshmukh,Fin.,03-17-2022,640000,Chenai,,Left
+,Tara Nair,Operations,2016-09-13,310000,mumbai,tara.nair@example.com,Resigned
+EMP0104,SNEHA GUPTA,Sales,31/02/2021,"1,570,000",Bangalore,sneha.guptaexample.com,Active
+EMP0115,Aditya Iyer,SALES,04-03-2017,"₹2,105,000",Pune, ADITYA.IYER@EXAMPLE.COM ,
+EMP0047,Aarav Deshmukh,Operations,2020-07-23,865000,Pune,aarav.deshmukh@example.com,Active
+EMP0093,priya joshi,Human Resources,2023-09-16,670000,Mumbai,priya.joshiexample.com,Active
+EMP0072,ROHAN JOSHI,Human resources,07-06-2015,"1,355,000",Chennai,rohan.joshi@example.com,Resigned
+EMP0087,Meera Iyer,Finance,10/09/2016,800000,Mumbai,meera.iyer@example.com,On Leave
+EMP0057,Tara Gupta,Human Resources,"March 15, 2020","₹2,450,000",Pune, TARA.GUPTA@EXAMPLE.COM ,resigned
+,Nikhil Nair,operations,06-21-2019,1980000,Chennai,nikhil.nair@example.com,Y
+EMP0106,Aarav Patel,Finance,12/06/2016,2205000,mumbai,aarav.patel@example.com,Active
+EMP0019,Aditya Gupta,Operations,10-08-2022,Rs. 930000,Chennai,aditya.gupta@@example.com,Active
+EMP0065,Pooja Gupta,Sales,07-14-2021,755000,Hyderabad,pooja.gupta@example.com,On Leave
+EMP0075,TARA NAIR,Operations,21/06/2018,1675000,Mumbai ,tara.nair@example.com,Resigned
+EMP0055,Vikram Patel,Engineering,2020-01-05 00:00:00,900000,Hyderabad,vikram.patel@example.com,Resigned
+EMP0029,Kabir Joshi,SALES,2017-04-03,1800000,Chenai,kabir.joshi@example.com,Resigned
+EMP0079,Aarav Patel,finance,13-Nov-2018,1920000,chennai,aarav.patel@example.com,Active
+EMP0120,Rohan Reddy,Human Resources,2023-01-02,"₹1,370,000",Pune ,rohan.reddy@example.com,Active
+EMP0050,Kabir Reddy,Engineering,"July 06, 2023",1405000,Pune,kabir.reddy@example.com,Resigned
+EMP0117,Ananya Sharma,Sale,14-Mar-2021,1955000,Bengaluru,ananya.sharma@example.com,active
+EMP0038,Isha Deshmukh,Engineering,2017-02-16,"2,245,000",Chennai,isha.deshmukh@@example.com,On Leave
+EMP0049,Kabir Iyer,Sale,26-Apr-2022,2445000,mumbai,kabir.iyer@example.com,
+,Nikhil Patel,Engineering,2017-04-22 00:00:00,"2,225,000",Pune,nikhil.patel@example.com,active
+EMP0034,Sneha Gupta,Sales,25/03/2020,TBD,Hyderbad,sneha.guptaexample.com,On Leave
+EMP0044,POOJA PATEL,Ops,10-10-2023,"1,650,000",Pune,pooja.patel@example.com,
+EMP0008,Riya Iyer,Sales,,Rs. 1880000,Bengaluru,riya.iyer@example.com,Active
+EMP0063,siddharth reddy,Finance,05-08-2019,-1870000,Chennai,siddharth.reddy@example.com,Resigned
+EMP0025,Isha Patel,hr,2017-01-11,Rs. 1580000,Bangalore,,
+,rohan menon,Engineering,2020-07-17 00:00:00,"₹1,905,000",Bengaluru,rohan.menon@example.com,Resigned
+EMP0098,Nikhil Sharma,Engineering,"November 08, 2022",315000,HYDERABAD,nikhil.sharma@example.com,Active
+EMP0070,Nikhil Gupta,Operations,2021-01-03,"1,240,000",Pune,nikhil.guptaexample.com,on leave
+EMP0110,Isha Nair,Engg,26/08/2023,"₹985,000",Hyderabad,isha.nairexample.com,resigned
+EMP0052,Neha Reddy,sales ,2015-06-28,2145000,Bengaluru,neha.reddy@example.com,resigned
+,Riya Sharma,Operations,2015-07-23,"₹665,000",Chennai,riya.sharma@example.com,on leave
+EMP0061,Vikram Sharma,Engineering,10/04/2016,715000,mumbai,vikram.sharma@example.com,Leave
+EMP0064,Tara Iyer,Engineering,2016-09-04,-1735000,Bengaluru,tara.iyer@example.com,Active
+EMP0003,Rahul Patel,Operations,02-Sep-2015,"1,490,000",Pune,rahul.patel@example.com,Resigned
+EMP0067,Tara Patel,Finance,31/02/2021,795000,Chennai,tara.patel@example.com,On Leave
+EMP0023,Diya Iyer,SALES,07-11-2024,"1,615,000",Mumbai,diya.iyer@example.com,
+EMP0091,Nikhil Kulkarni,Engineering ,2022-03-03,2050000,Chennai,nikhil.kulkarni@@example.com,Active
+EMP0082,Aarav Nair,Ops,04-04-2020,1035000,PUNE,aarav.nair@example.com,Leave
+EMP0027,Isha Reddy,Human resources,24/11/2018,440000,Mumbai, ISHA.REDDY@EXAMPLE.COM ,on leave
+EMP0015,Pooja  Nair, Finance,not available,"₹695,000",Mumbai ,pooja.nairexample.com,Y
+EMP0040,Priya Kulkarni,SALES,07-02-2022,"₹2,375,000",hyderabad,,resigned
+EMP0094,Sneha Gupta,Human Resources,2023-10-15,Rs. 1390000,Hyderabad,sneha.guptaexample.com,On Leave
+,Tara Menon,Human Resources,not available,"1,105,000",Hyderabad,tara.menon@example.com,Leave
+EMP0021,Rohan Deshmukh,Human Resources,2023-13-05,Rs. 710000,Hyderabad,rohan.deshmukh@example.com,Active
+EMP0097,Aditya Menon,FINANCE,28-May-2024,Rs. 1420000,chennai,aditya.menon@example.com,Left
+EMP0039,Diya Nair,Engineering,03-24-2022,"₹735,000",Chenai,diya.nair@example.com,Active
+EMP0107,SIDDHARTH JOSHI,Sales,05-11-2015,1295000,Pune ,siddharth.joshi@example.com,Resigned
+EMP0011,Neha Deshmukh,Engineering,05-Apr-2015,365000,Mumbai ,neha.deshmukh@example.com,Resigned
+EMP0042,neha sharma,Engineering,15/01/2019,"₹1,950,000",Bengaluru,neha.sharma@example,resigned
+EMP0055,Vikram Patel,Engineering,2020-01-05 00:00:00,900000,Hyderabad,vikram.patel@example.com,Resigned
+EMP0108,Diya Reddy,Sales,2019-12-03,1950000,Chennai,diya.reddy@example.com,Resigned
+EMP0075,TARA NAIR,Operations,21/06/2018,1675000,Mumbai,tara.nair@example.com,Resigned
+EMP0020,Vikram Joshi,HR,2019-05-27,10.8 lakh,Hyderabad,vikram.joshi@example.com,Active
+EMP0047,Aarav Deshmukh,Operations,2020-07-23,865000,Pune,aarav.deshmukh@example.com,Active
+,Kabir Reddy, Finance,2020-02-22,460000,Bengaluru,kabir.reddy@example.com,Left
+EMP0001,Neha Iyer,engineering,2024-03-17,"₹1,410,000",Poona,neha.iyer@example.com,active
+EMP0107,SIDDHARTH JOSHI,Sales,05-11-2015,1295000,Pune,siddharth.joshi@example.com,Resigned
