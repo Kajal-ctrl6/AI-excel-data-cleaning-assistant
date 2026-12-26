@@ -1,0 +1,206 @@
+Order_ID,Order_Date,Customer,Region,Product,Quantity,Unit_Price,Paid
+SO-10001,11/06/2024,Customer 031,west,Monitor,32,45000,No
+SO-10002,2023-13-05,Customer 060,W,Monitor,13,1500,TRUE
+SO-10003,16/09/2024,Customer 009,South,Headset,2,800,Yes
+SO-10004,2024-10-19,Customer 054,east ,Monitor,14,1500,
+SO-10005,03-11-2024,Customer 046,West,Keyboard,12,"$12,000.00",yes
+SO-10006,2024-06-20,Customer 041,North,Laptop,34,1500,Y
+SO-10007,"October 15, 2024",Customer 024,W,Laptop,16,12000,No
+SO-10008,13-Jun-2024,Customer 056,North,Laptop,23,"$12,000.00",
+SO-10009,"September 28, 2024",Customer 009,east ,Monitor,33,45000,Yes
+SO-10010,2024-05-13,Customer 039,North,Monitor,7,"$12,000.00",No
+SO-10011,04/03/2024,Customer 038,South,Laptop,3,1500,N
+SO-10012,24-Aug-2024,Customer 011,South,mouse ,10,3500,Yes
+SO-10013,22/06/2024,Customer 054,east ,Headset,4,1500,yes
+SO-10014,not available,Customer 016,North,Laptop,21,3500,No
+SO-10015,15-Sep-2024,Customer 015,W,Mouse,28,12000,Yes
+SO-10016,12-13-2024,Customer 041,North,Headset,40,"$1,500.00",Yes
+SO-10017,2024-05-27,Customer 023,East,Headset,16,45000,TRUE
+SO-10018,00/00/0000,Customer 008,North,Mouse,30,"$3,500.00",No
+SO-10019,12-21-2024,Customer 042,West,Keyboard,30,3500,
+SO-10020,04/05/2024,Customer 013,East,Headset,20,45000,Y
+SO-10021,15/06/2024,Customer 019,South,Laptop,21,"$3,500.00",No
+SO-10022,21/09/2024,Customer 029,West,Headset,29,45000,Y
+SO-10023,12-Mar-2024,Customer 040,East,Headset,22,1500,
+SO-10024,2024-02-22,Customer 050,West,Mouse,9,800,yes
+SO-10025,26/02/2024,Customer 029,West,Keyboard,40,3500,yes
+SO-10026,13/07/2024,Customer 012,West,Mouse,1,800,No
+SO-10027,2023-13-05,Customer 028,West,Laptop,,3500,TRUE
+SO-10028,08-11-2024,Customer 034,West,Mouse,35,3500,false
+SO-10029,2024-09-25,Customer 027,East,Headset,1,"$45,000.00",N
+SO-10030,13-Aug-2024,Customer 058,East,Headset,32,$800.00,false
+SO-10031,06-08-2024,Customer 008,West,Keyboard,24,45000,yes
+SO-10032,2024-09-18,Customer 058,south,headset ,34,1500,Yes
+SO-10033,06-Jun-2024,Customer 036,east ,Laptop,1,45000,N
+SO-10034,2024-10-17,Customer 042,South,Monitor,32,3500,No
+SO-10035,2024-09-17,Customer 007,Sth,Headset,11,3500,Yes
+SO-10036,2024-06-30,Customer 003,west,Headset,10,"$12,000.00",yes
+SO-10037,07-21-2024,Customer 003,North,Monitor,4,"$12,000.00",Y
+SO-10038,04/06/2024,Customer 017,West,Laptop,1,800,N
+SO-10039,30/12/2024,Customer 051,East,monitor ,20,$800.00,TRUE
+SO-10040,28/02/2024,Customer 056,East,Laptop,36,1500,false
+SO-10041,2024-08-27,Customer 016,South,Laptop,25,"$12,000.00",Y
+SO-10042,"October 05, 2024",Customer 009,North,Monitor,13,1500,yes
+SO-10043,,Customer 014,east ,Keyboard,38,12000,false
+SO-10044,2024-09-18,Customer 056,South,Laptop,26,"$3,500.00",yes
+SO-10045,2024-06-08,Customer 046,north,Monitor,37,12000,No
+SO-10046,13-Sep-2024,Customer 013,NORTH,keyboard ,36,1500,TRUE
+SO-10047,2024-11-17 00:00:00,Customer 056,West,Monitor,,800,false
+SO-10048,00/00/0000,Customer 023,East,keyboard ,2,800,N
+SO-10049,2024-11-07,Customer 013,North,Laptop,26,45000,Y
+SO-10050,2024-09-23,Customer 028,South,Laptop,37,800,TRUE
+SO-10051,2024-12-22,Customer 016,North,keyboard ,38,3500,No
+SO-10052,2024-04-23,Customer 006,east ,Keyboard,26,3500,
+SO-10053,12-10-2024,Customer 060,North,Monitor,,800,TRUE
+SO-10054,2024-11-22,Customer 017,south,Keyboard,35,"$12,000.00",TRUE
+SO-10055,09/12/2024,Customer 046,Sth,Keyboard,9,$800.00,Y
+SO-10056,07/10/2024,Customer 011,South,Mouse,22,45000,N
+SO-10057,03/07/2024,Customer 003,NORTH,Laptop,19,45000,No
+SO-10058,08-27-2024,Customer 019,south,mouse ,21,800,No
+SO-10059,02-25-2024,Customer 028,West,Keyboard,ten,1500,TRUE
+SO-10060,2024-01-15,Customer 026,South,Monitor,6,12000,Y
+SO-10061,16/06/2024,Customer 042,North,Keyboard,20,3500,TRUE
+SO-10062,02-24-2024,Customer 041,South,Mouse,4,45000,
+SO-10063,06-02-2024,Customer 041,east ,Mouse,32,12000,Yes
+SO-10064,21-Apr-2024,Customer 001,east ,Laptop,31,12000,yes
+SO-10065,05-Jan-2024,Customer 053,west,Laptop,5,800,false
+SO-10066,04/10/2024,Customer 030,South,Monitor,31,45000,No
+SO-10067,2024-12-03,Customer 037,North,Monitor,22,3500,Yes
+SO-10068,2024-12-19,Customer 043,South,Mouse,15,$800.00,
+SO-10069,2024-04-26,Customer 057,east ,Keyboard,17,"$45,000.00",TRUE
+SO-10070,2024-08-22,Customer 037,East,Headset,15,3500,No
+SO-10071,10-08-2024,Customer 054,East,Headset,9,3500,yes
+SO-10072,31-Aug-2024,Customer 009,South,Mouse,13,3500,Yes
+SO-10073,02-Mar-2024,Customer 028,South,monitor ,30,1500,false
+SO-10074,2024-12-14,Customer 017,Sth,Headset,24,1500,Yes
+SO-10075,08/10/2024,Customer 039,west,Monitor,7,"$1,500.00",
+SO-10076,2024-02-26,Customer 017,N.,Mouse,2,800,TRUE
+SO-10077,13/01/2024,Customer 010,West,Laptop,29,"$45,000.00",Y
+SO-10078,"December 20, 2024",Customer 026,east ,Headset,31,12000,Yes
+SO-10079,27/08/2024,Customer 030,South,Laptop,11,1500,N
+SO-10080,2024-11-07,Customer 010,North,Mouse,16,800,TRUE
+SO-10081,09-27-2024,Customer 009,West,headset ,37,"$3,500.00",N
+SO-10082,"July 04, 2024",Customer 051,East,Monitor,37,45000,false
+SO-10083,"June 28, 2024",Customer 046,West,keyboard ,33,12000,
+SO-10084,2024-06-27,Customer 014,W,Mouse,16,12000,Y
+SO-10085,2024-06-06,Customer 037,North,Keyboard,10,"$1,500.00",No
+SO-10086,not available,Customer 050,South,Laptop,20,3500,Y
+SO-10087,12-Jan-2024,Customer 041,west,Mouse,17,3500,TRUE
+SO-10088,,Customer 004,N.,Monitor,-3,12000,Yes
+SO-10089,13/06/2024,Customer 048,W,Keyboard,2,12000,Yes
+SO-10090,00/00/0000,Customer 017,North,Laptop,40,1500,false
+SO-10091,29-Dec-2024,Customer 022,north,Monitor,27,3500,false
+SO-10092,02-Oct-2024,Customer 056,West,Headset,28,"$1,500.00",TRUE
+SO-10093,29-Nov-2024,Customer 046,East,Headset,3,"$1,500.00",TRUE
+SO-10094,21-Feb-2024,Customer 050,North,Monitor,36,800,Yes
+SO-10095,10-05-2024,Customer 036,South,Headset,8,"$45,000.00",Y
+SO-10096,28-Jun-2024,Customer 016,South,Monitor,34,45000,yes
+SO-10097,2024-01-14,Customer 047,east ,Keyboard,14,1500,yes
+SO-10098,2024-05-08,Customer 046,East,Monitor,15,45000,TRUE
+SO-10099,"October 18, 2024",Customer 031,West,Keyboard,32,"$12,000.00",TRUE
+SO-10100,03/01/2024,Customer 058,W,Headset,6,"$1,500.00",Yes
+SO-10101,2024-08-12,Customer 056,Sth,Laptop,24,45000,Y
+SO-10102,2024-06-29,Customer 011,West,Mouse,10,3500,yes
+SO-10103,2024-04-30,Customer 041,West,headset ,3,3500,No
+SO-10104,"February 03, 2024",Customer 008,North,Headset,4,"$1,500.00",Y
+SO-10105,31/02/2021,Customer 023,North,Monitor,34,"$1,500.00",Y
+SO-10106,2023-13-05,Customer 033,N.,Keyboard,,"$1,500.00",
+SO-10107,19/12/2024,Customer 056,West,Mouse,36,1500,Y
+SO-10108,2024-03-14 00:00:00,Customer 041,east ,Mouse,25,800,No
+SO-10109,26/01/2024,Customer 036,N.,Keyboard,40,45000,
+SO-10110,10-30-2024,Customer 025,east ,Laptop,33,1500,false
+SO-10111,09-Nov-2024,Customer 017,North,Keyboard,35,12000,N
+SO-10112,07-05-2024,Customer 034,Sth,Monitor,5,3500,Y
+SO-10113,"July 04, 2024",Customer 053,North,Keyboard,21,800,TRUE
+SO-10114,2024-07-21,Customer 029,East,Mouse,6,"$1,500.00",Y
+SO-10115,09-07-2024,Customer 016,North,Mouse,9,1500,Yes
+SO-10116,01/04/2024,Customer 035,W,Keyboard,4,"$3,500.00",
+SO-10117,not available,Customer 040,North,Mouse,13,"$12,000.00",TRUE
+SO-10118,11/05/2024,Customer 025,East,Headset,28,3500,false
+SO-10119,2024-02-06,Customer 029,North,Mouse,14,1500,Yes
+SO-10120,00/00/0000,Customer 027,North,Laptop,38,3500,Yes
+SO-10121,2024-10-04,Customer 044,Sth,Mouse,13,$800.00,No
+SO-10122,"February 15, 2024",Customer 014,North,monitor ,7,800,Yes
+SO-10123,"July 27, 2024",Customer 056,East,Monitor,38,"$12,000.00",TRUE
+SO-10124,2024-07-15,Customer 055,W,Mouse,6,1500,N
+SO-10125,11/05/2024,Customer 009,east ,Mouse,28,"$3,500.00",false
+SO-10126,2024-12-05,Customer 021,south,Headset,30,"$3,500.00",N
+SO-10127,2024-12-29,Customer 038,East,Mouse,19,"$12,000.00",Y
+SO-10128,"March 11, 2024",Customer 005,East,Laptop,8,45000,Y
+SO-10129,04-18-2024,Customer 011,east ,Mouse,15,1500,Yes
+SO-10130,2024-12-27 00:00:00,Customer 044,East,Monitor,-3,"$1,500.00",N
+SO-10131,2024-06-07 00:00:00,Customer 021,West,Monitor,36,"$12,000.00",yes
+SO-10132,12-01-2024,Customer 006,south,Mouse,19,12000,Yes
+SO-10133,,Customer 005,W,mouse ,8,12000,N
+SO-10134,11-02-2024,Customer 049,east ,Monitor,18,"$1,500.00",No
+SO-10135,18-Mar-2024,Customer 004,NORTH,Monitor,23,12000,No
+SO-10136,2024-08-20,Customer 036,west,Mouse,ten,3500,No
+SO-10137,"October 22, 2024",Customer 005,East,Monitor,9,800,No
+SO-10138,2024-06-04,Customer 007,west,Mouse,1,800,false
+SO-10139,10-18-2024,Customer 033,east ,Headset,16,"$12,000.00",N
+SO-10140,00/00/0000,Customer 051,South,Monitor,7,"$45,000.00",TRUE
+SO-10141,11-15-2024,Customer 019,North,Headset,28,$800.00,Yes
+SO-10142,31/02/2021,Customer 014,South,Keyboard,5,3500,
+SO-10143,"July 29, 2024",Customer 003,south,Headset,1,"$1,500.00",false
+SO-10144,22-Apr-2024,Customer 046,South,Mouse,,12000,No
+SO-10145,"July 06, 2024",Customer 006,North,Headset,13,45000,
+SO-10146,28-Jan-2024,Customer 054,South,Monitor,17,1500,TRUE
+SO-10147,2024-04-28,Customer 038,North,Mouse,5,1500,Yes
+SO-10148,13/07/2024,Customer 006,east ,Mouse,26,"$1,500.00",
+SO-10149,02/08/2024,Customer 020,North,Monitor,8,800,
+SO-10150,2023-13-05,Customer 045,North,Headset,19,"$1,500.00",Yes
+SO-10151,18/05/2024,Customer 010,East,Headset,12,800,TRUE
+SO-10152,2024-11-06,Customer 054,East,Laptop,ten,"$3,500.00",N
+SO-10153,29-Jun-2024,Customer 036,East,Mouse,37,1500,TRUE
+SO-10154,15/11/2024,Customer 018,East,Mouse,5,3500,Yes
+SO-10155,31/02/2021,Customer 057,East,Headset,32,1500,Y
+SO-10156,2024-09-04,Customer 060,East,Headset,3,1500,yes
+SO-10157,17-Nov-2024,Customer 019,South,headset ,38,1500,yes
+SO-10158,2024-06-14,Customer 037,East,headset ,24,"$1,500.00",Yes
+SO-10159,28-Mar-2024,Customer 059,Sth,Keyboard,20,"$3,500.00",TRUE
+SO-10160,2024-06-13 00:00:00,Customer 026,east ,Keyboard,13,3500,TRUE
+SO-10161,08-18-2024,Customer 027,North,Keyboard,-3,3500,
+SO-10162,19/07/2024,Customer 059,East,Laptop,5,1500,Yes
+SO-10163,2024-07-03,Customer 016,West,Laptop,23,3500,yes
+SO-10164,2024-11-26,Customer 047,North,Mouse,20,12000,false
+SO-10165,21/06/2024,Customer 012,East,Headset,26,800,TRUE
+SO-10166,2024-12-15,Customer 027,south,Monitor,14,1500,TRUE
+SO-10167,"December 09, 2024",Customer 016,South,Laptop,10,12000,yes
+SO-10168,2024-11-09 00:00:00,Customer 046,W,Monitor,9,800,No
+SO-10169,2024-02-06,Customer 021,W,Monitor,2,3500,
+SO-10170,2024-08-27,Customer 015,NORTH,Headset,3,"$3,500.00",N
+SO-10171,2024-01-16,Customer 012,W,Laptop,37,"$3,500.00",No
+SO-10172,00/00/0000,Customer 015,North,Laptop,26,800,false
+SO-10173,2024-10-21,Customer 030,West,Headset,5,800,N
+SO-10174,24-May-2024,Customer 005,North,Mouse,26,12000,N
+SO-10175,"December 25, 2024",Customer 019,West,Headset,13,"$3,500.00",N
+SO-10176,05-15-2024,Customer 041,east ,Keyboard,1,3500,false
+SO-10177,22/02/2024,Customer 055,east ,Laptop,2,800,
+SO-10178,2024-10-15,Customer 025,Sth,Monitor,7,3500,yes
+SO-10179,2024-03-09,Customer 008,east ,laptop ,11,$800.00,No
+SO-10180,2024-10-13 00:00:00,Customer 032,West,Laptop,22,3500,yes
+SO-10181,00/00/0000,Customer 030,North,Mouse,7,3500,Yes
+SO-10182,29-Nov-2024,Customer 046,East,Mouse,11,800,Y
+SO-10183,2024-07-14,Customer 016,North,Laptop,32,3500,N
+SO-10184,"April 12, 2024",Customer 003,North,Monitor,16,"$45,000.00",yes
+SO-10185,2024-08-27,Customer 049,West,Laptop,3,12000,Y
+SO-10186,2024-07-14 00:00:00,Customer 001,west,Laptop,7,3500,No
+SO-10187,28/05/2024,Customer 043,N.,Monitor,35,3500,
+SO-10188,09/12/2024,Customer 008,South,headset ,8,"$12,000.00",N
+SO-10189,20/05/2024,Customer 049,NORTH,Keyboard,6,"$1,500.00",No
+SO-10190,04-19-2024,Customer 030,North,Headset,8,3500,No
+SO-10191,09-Dec-2024,Customer 055,North,Laptop,4,45000,
+SO-10192,"June 02, 2024",Customer 002,west,Monitor,9,1500,
+SO-10193,07/01/2024,Customer 002,W,Keyboard,ten,12000,No
+SO-10194,09/06/2024,Customer 022,South,Mouse,7,45000,N
+SO-10195,2024-11-27,Customer 019,East,Keyboard,34,"$45,000.00",Y
+SO-10196,not available,Customer 049,East,Laptop,40,12000,TRUE
+SO-10197,04-Feb-2024,Customer 020,south,Laptop,5,"$3,500.00",No
+SO-10198,2024-08-18,Customer 007,east ,Monitor,33,1500,No
+SO-10199,2024-04-15,Customer 054,East,Monitor,22,1500,TRUE
+SO-10200,2024-02-15,Customer 043,North,Keyboard,13,"$45,000.00",No
+SO-10012,24-Aug-2024,Customer 011,South,mouse ,10,3500,Yes
+SO-10100,03/01/2024,Customer 058,W,Headset,6,"$1,500.00",Yes
+SO-10129,04-18-2024,Customer 011,east ,Mouse,15,1500,Yes
+SO-10176,05-15-2024,Customer 041,east ,Keyboard,1,3500,false
+SO-10002,2023-13-05,Customer 060,W,Monitor,13,1500,TRUE

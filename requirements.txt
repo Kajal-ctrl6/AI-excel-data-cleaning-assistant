@@ -1,0 +1,14 @@
+# Core app (installed now)
+streamlit==1.68.0
+pandas==3.1.2
+numpy==2.5.5
+openpyxl==3.1.5        # .xlsx / .xlsm read + write
+xlrd==2.0.2            # legacy .xls read only
+python-dotenv==1.2.4   # loads settings and API keys from .env
+plotly==7.2.0          # interactive charts (Phase 2)
+rapidfuzz==4.0.1       # fuzzy matching for categories and duplicates (Phase 3)
+pydantic==2.14.4       # validates every AI response against a schema (Phase 4)
+openai==3.74.1         # LLM provider, swappable (Phase 4)
+
+# Development
+pytest==9.2.0
