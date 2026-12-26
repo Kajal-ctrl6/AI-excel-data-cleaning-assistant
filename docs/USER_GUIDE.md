@@ -170,3 +170,23 @@ weighted average using `QUALITY_WEIGHTS` in `config/settings.py`
 (30/20/25/15/10 by default). Flagged values still count against the score,
 because flagging does not fix them. **The score is an indicator, not proof that
 the data is factually correct.**
+
+## One-step cleaning, without the web app
+
+Give `clean.py` a file and it saves `<name>_cleaned.xlsx` next to it. The original is never changed, no AI is called
+and nothing is sent online.
+
+* **Windows:** double-click `Clean File.bat` and choose a file, or drag files onto it. The first run sets itself up.
+* **VS Code:** open `clean.py` and press Run, then choose a file. Run `Clean File.bat` once first and select the
+  `.venv` interpreter.
+* **Terminal:** `pip install -r requirements-cli.txt`, then `python clean.py sales.xlsx`.
+
+Clear-cut fixes are applied: spaces, categories that differ only by case or punctuation, numbers stored as text,
+unambiguous dates and exact duplicate rows. Suspicious values get a `Flag:` column. Doubtful changes are only listed.
+
+| Option | Effect |
+|---|---|
+| `--fix-likely` | Also apply likely spelling variants and capitalisation fixes |
+| `--dates day-first` or `month-first` | How to read dates such as 05/04/2023 |
+| `--keep-duplicates` | Do not remove exact duplicate rows |
+| `--sheet NAME` | Clean only this worksheet (default: every sheet that has problems) |

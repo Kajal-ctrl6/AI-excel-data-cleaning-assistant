@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+* One-step cleaning: `python clean.py yourfile.xlsx` (or drop a file on `Clean File.bat` on Windows) saves a cleaned
+  workbook next to the original. Clear-cut fixes are applied; doubtful ones are listed and left alone.
+* Fixed: a column whose slash dates were all ambiguous lost its day/month question instead of asking it.
+
 ## 1.0.0 (Phase 8): ready to ship
 * End-to-end app tests with Streamlit's `AppTest` (every page, the full workflow, and the "do not delete" rule).
 * Edge-case review: empty, header-only, one-cell, duplicate-header, semicolon, non-Latin, 120-column and 20,000-row files.
